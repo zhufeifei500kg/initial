@@ -1,0 +1,16 @@
+{
+  "1": {
+    "username": "your_account_1",
+    "password": "your_password_1",
+    "phone": "your_phone_1",
+    "buddy_ids": "your_buddy_id_1",
+    "label": "账号1"
+  },
+  "2": {
+    "username": "your_account_2",
+    "password": "your_password_2",
+    "phone": "your_phone_2",
+    "buddy_ids": "your_buddy_id_2",
+    "label": "账号2"
+  }
+}

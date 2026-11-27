@@ -1,0 +1,7 @@
+playwright
+numpy
+Pillow
+pytesseract
+pycryptodome
+scipy
+
